@@ -1,0 +1,11 @@
+sr_type,owner_department,n,breach_rate,median_days,p90_days
+Tree Debris Clean-Up Request,Streets and Sanitation,57256,0.558,8.808,49.875
+Pothole in Street Complaint,CDOT - Department of Transportation,62126,0.516,7.675,90.0
+Alley Light Out Complaint,CDOT - Department of Transportation,9853,0.403,5.19,29.154
+Rodent Baiting/Rat Complaint,Streets and Sanitation,81649,0.334,3.99,12.689
+Water On Street Complaint,DWM - Department of Water Management,17802,0.201,1.341,52.195
+Street Light Out Complaint,CDOT - Department of Transportation,57316,0.185,2.45,13.597
+Tree Emergency,Streets and Sanitation,66825,0.147,1.061,9.387
+Traffic Signal Out Complaint,CDOT - Department of Transportation,43836,0.132,0.105,11.729
+Water in Basement Complaint,DWM - Department of Water Management,23966,0.017,0.119,1.667
+Graffiti Removal Request,Streets and Sanitation,166603,0.003,0.648,2.7

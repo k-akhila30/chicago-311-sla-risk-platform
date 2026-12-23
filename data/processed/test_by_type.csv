@@ -1,0 +1,11 @@
+sr_type,n,breach_rate,mean_score,median_days
+Rodent Baiting/Rat Complaint,19201,0.8004,0.4676,10.9988
+Pothole in Street Complaint,7705,0.7703,0.6888,28.904
+Tree Debris Clean-Up Request,14580,0.5662,0.6308,9.1667
+Alley Light Out Complaint,1541,0.4627,0.5265,6.0645
+Street Light Out Complaint,9792,0.216,0.3058,2.7619
+Traffic Signal Out Complaint,7940,0.169,0.2657,0.1194
+Water On Street Complaint,3278,0.137,0.3613,1.0589
+Tree Emergency,16702,0.0694,0.1478,1.0073
+Water in Basement Complaint,2684,0.0224,0.1215,0.4381
+Graffiti Removal Request,31501,0.0019,0.0699,0.5782

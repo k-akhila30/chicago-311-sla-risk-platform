@@ -1,0 +1,11 @@
+sr_type,train_breach_rate,test_breach_rate,train_n,test_n,change_pp
+Rodent Baiting/Rat Complaint,0.1904,0.8004,62448,19201,61.0045
+Pothole in Street Complaint,0.4805,0.7703,54421,7705,28.9766
+Alley Light Out Complaint,0.3922,0.4627,8312,1541,7.0483
+Traffic Signal Out Complaint,0.1239,0.169,35896,7940,4.5076
+Street Light Out Complaint,0.1787,0.216,47524,9792,3.7325
+Tree Debris Clean-Up Request,0.5552,0.5662,42676,14580,1.098
+Water in Basement Complaint,0.0162,0.0224,21282,2684,0.6144
+Graffiti Removal Request,0.0037,0.0019,135102,31501,-0.1727
+Water On Street Complaint,0.2152,0.137,14524,3278,-7.8256
+Tree Emergency,0.1727,0.0694,50123,16702,-10.3282

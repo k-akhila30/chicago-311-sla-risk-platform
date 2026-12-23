@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chicago-311-sla-risk-platform"
+version = "0.1.0"
+description = "Predict which Chicago 311 field-service requests will breach a 7-day closure SLA at intake, so operations teams can triage before requests age"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "pandas>=2.0",
+  "numpy>=1.26",
+  "scikit-learn>=1.5",
+  "lightgbm>=4.0",
+  "matplotlib>=3.8",
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.37"]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[project.scripts]
+sla-risk-pipeline = "sla_risk.pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

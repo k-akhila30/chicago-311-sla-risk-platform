@@ -1,0 +1,5 @@
+capacity_fraction,flagged,breaches_caught,breach_recall,precision_in_flagged,lift_vs_random
+0.05,5746,4881,0.1377,0.8495,2.75
+0.1,11492,9487,0.2676,0.8255,2.68
+0.2,22984,16973,0.4787,0.7385,2.39
+0.3,34477,23703,0.6685,0.6875,2.23
